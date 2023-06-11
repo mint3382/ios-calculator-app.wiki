@@ -1,3 +1,3 @@
-# 🏦💰계산기 _ 훈민트
+# 🏦💰계산기
 
 ![](https://hackmd.io/_uploads/SJStjdW82.png)
